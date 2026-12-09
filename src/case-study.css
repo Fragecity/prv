@@ -1,0 +1,47 @@
+.prv-case-study .prv-cover-heading { border: 0; padding-bottom: 8px; }
+.prv-case-study .prv-cover-heading h1 { font-size: 72px; }
+.prv-case-study .prv-cover-layout .prv-subtitle { margin-top: 18px; font-size: 25px; }
+.prv-case-study .prv-divider .prv-contents { max-width: 880px; }
+.prv-case-study .prv-divider .prv-contents a, .prv-case-study .prv-overview-body .prv-contents a {
+  padding: 14px 0;
+}
+.prv-case-study .prv-page-layout { padding-top: 46px; }
+.prv-case-study .prv-body { padding-top: 20px; }
+.prv-case-study .case-page { height: 100%; display: grid; grid-template-rows: auto 1fr auto; gap: 22px; }
+.prv-case-study .case-intro { font-size: 23px; line-height: 1.55; max-width: 1050px; }
+.prv-case-study .case-spread { display: grid; grid-template-columns: minmax(0, 1fr) 416px; gap: 28px; min-height: 0; }
+.prv-case-study .case-plate {
+  align-self: start; padding: 25px 28px; border-radius: 4px;
+  background: var(--prv-wash); border-top: 1px solid var(--prv-rule);
+}
+.prv-case-study .plate-title { margin: 0 0 18px; color: var(--prv-ink); font-size: 18px; font-weight: 650; }
+.prv-case-study .plate-note { margin-top: 20px; font-size: 20px; line-height: 1.55; }
+.prv-case-study .case-source { color: var(--prv-muted); font-size: 16px; }
+.prv-case-study .expert-path { display: grid; justify-items: center; text-align: center; }
+.prv-case-study .tensor { font-size: 20px; color: var(--prv-ink); }
+.prv-case-study .expert-branches {
+  display: flex; gap: 14px; justify-content: center; width: 90%; position: relative;
+  margin: 12px 0; padding-block: 10px; border-block: 1px solid var(--prv-rule);
+}
+.prv-case-study .expert-op { background: var(--prv-blue-fill); border: 1px solid var(--prv-rule); border-radius: 5px; padding: 8px 16px; }
+.prv-case-study .expert-branches .expert-op { flex: 1; }
+.prv-case-study .expert-op strong, .prv-case-study .expert-op span { display: block; }
+.prv-case-study .expert-op span { font-size: 20px; }
+.prv-case-study .expert-merge { font-size: 20px; }
+.prv-case-study .expert-merge + .expert-op { margin: 12px 0; font-size: 22px; }
+.prv-case-study .estimate { padding: 22px 0 18px; border-bottom: 1px solid var(--prv-line); }
+.prv-case-study .estimate span { font-size: 20px; }
+.prv-case-study .estimate strong { display: block; color: var(--prv-accent); font-size: 79px; line-height: 1.28; letter-spacing: -.05em; }
+.prv-case-study .formula { margin-top: 18px; font-size: 27px; font-weight: 650; }
+.prv-case-study .case-spread .prv-expandable {
+  padding: 8px 17px; gap: 4px;
+  font-size: 22px; line-height: 1.35;
+}
+.prv-case-study .case-spread .prv-expandable-detail { font-size: 18px; line-height: 1.36; }
+.prv-case-study .timing-gap { color: var(--prv-error); font-weight: 650; }
+.prv-case-study .case-plate table { font-size: 20px; border-block: 1px solid var(--prv-rule); }
+.prv-case-study .case-plate th, .prv-case-study .case-plate td { padding: 16px 5px; }
+.prv-case-study .case-plate td { font-variant-numeric: tabular-nums; }
+.prv-case-study .case-plate td, .prv-case-study .case-plate thead th:not(:first-child) { text-align: right; }
+.prv-case-study .case-plate tbody th { font-weight: 500; }
+.prv-case-study .case-plate td:last-child { font-weight: 700; color: var(--prv-measurement-ink); }

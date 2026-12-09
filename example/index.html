@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>A800 单专家推理</title>
+  </head>
+  <body>
+    <main id="presentation" data-prv-fullscreen>
+      <p id="local-help" hidden>这是演示稿的源码入口。运行 <code>npm run build</code> 后，<a href="../dist/index.html">打开可离线播放的 HTML</a>。</p>
+    </main>
+    <script>
+      if (location.protocol === 'file:') document.getElementById('local-help').hidden = false
+    </script>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "@local/prv",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "基于 Reveal.js 的学术演示模板",
+  "exports": {
+    ".": "./src/index.js",
+    "./logos/*": "./example/assets/*"
+  },
+  "files": [
+    "src",
+    "example/assets"
+  ],
+  "scripts": {
+    "dev": "vite example",
+    "build": "vite build example --base ./ --outDir ../dist --emptyOutDir",
+    "preview": "vite preview example --outDir ../dist",
+    "create": "node scripts/create.mjs"
+  },
+  "dependencies": {
+    "reveal.js": "5.2.1"
+  },
+  "devDependencies": {
+    "vite": "7.3.6",
+    "vite-plugin-singlefile": "2.3.4"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
