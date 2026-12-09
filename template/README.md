@@ -25,7 +25,7 @@ npm run dev
 
 要加一页，复制 `page2/` 为同一章下的 `page3/`，修改其中的 `main.js`。要加一章，复制 `sec1/` 为 `sec2/`，改写章节名称和各页内容。框架按目录名中的数字排序并生成目录和页码。
 
-排版和配色见 [design.md](./design.md)。交给编码助手修改时，可以让它先读 [agents.md](./agents.md)。
+排版和配色见 [DESIGN.md](./DESIGN.md)。交给编码助手修改时，可以让它先读 [AGENTS.md](./AGENTS.md)。
 
 ## 导出与分享
 
