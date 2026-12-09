@@ -1,0 +1,20 @@
+{
+  "name": "my-presentation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base ./",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@local/prv": "https://codeload.github.com/Fragecity/prv/tar.gz/59168b4ac16acdbd55d480569ec2101b177f02a4"
+  },
+  "devDependencies": {
+    "vite": "7.3.6",
+    "vite-plugin-singlefile": "2.3.4"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
