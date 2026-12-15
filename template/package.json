@@ -8,7 +8,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@local/prv": "https://codeload.github.com/Fragecity/prv/tar.gz/59168b4ac16acdbd55d480569ec2101b177f02a4"
+    "@local/prv": "https://codeload.github.com/Fragecity/prv/tar.gz/a94c84c028f56ece16d0ee999744453c090e5432"
   },
   "devDependencies": {
     "vite": "7.3.6",
